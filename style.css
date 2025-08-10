@@ -1,0 +1,84 @@
+
+ /*/////////    CSS Before Adding Media Queries   /////////////*/
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  overflow-x: hidden;
+}
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  background: #333;
+  padding: 10px;
+  list-style: none;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.column {
+  flex: 1;
+  padding: 20px;
+}
+
+.left {
+  background-color: #f0f0f0;
+}
+
+.right {
+  background-color: #d0d0d0;
+}
+
+ /*/////////////////////////    Adding Media Queries for Mobile (max-width: 768px) //////// */
+
+
+ /* Responsive design for tablets and smaller devices */
+@media screen and (max-width: 768px) {
+  
+  /* Stack columns vertically */
+  .container {
+    flex-direction: column;
+  }
+
+  /* Reduce padding for small screens */
+  .column {
+    padding: 10px;
+  }
+
+  /* Navigation menu stacks vertically */
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar li {
+    margin: 10px 0;
+  }
+
+  /* Reduce font size for smaller screens */
+  body {
+    font-size: 14px;
+  }
+
+  /* Make images responsive */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
